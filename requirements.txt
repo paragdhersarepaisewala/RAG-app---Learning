@@ -26,3 +26,8 @@ python-dotenv
 # Performance & Hardware
 torch
 accelerate
+
+# API
+fastapi
+uvicorn
+python-multipart

@@ -25,7 +25,7 @@ embedding = MistralAIEmbeddings(
     model='mistral-embed'
 )
 
-persist_dir = './pdf_rag'
+persist_dir = './Pdf_rag/VectorDB'
 
 if os.path.exists(persist_dir) and os.listdir(persist_dir):
     vector_store = Chroma(
